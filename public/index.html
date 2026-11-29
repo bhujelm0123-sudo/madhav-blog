@@ -7,6 +7,10 @@
   <meta name="theme-color" content="#0f172a">
 
   <title>Madhav Bhujel | Ideas, Education &amp; Technology</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.png">
   <link rel="canonical" href="https://blog.madhavbhujel.com.np/" id="canonical">
   <meta name="description" content="Articles about education, academic operations, data, and digital tools." id="page-description">
   <meta property="og:type" content="website" id="og-type">
@@ -191,25 +195,18 @@
       flex-shrink: 0;
     }
 
-    .brand-mark {
+    .brand-logo-img {
       width: 40px;
       height: 40px;
-      display: grid;
-      place-items: center;
-      background: var(--ink);
-      color: var(--bg);
-      border-radius: 11px;
-      font-family: "Newsreader", Georgia, serif;
-      font-size: 20px;
-      font-weight: 500;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
       box-shadow: var(--shadow-xs);
-      transition: transform 0.2s ease, background-color 0.2s ease;
+      transition: transform 0.2s ease;
     }
 
-    .brand:hover .brand-mark {
-      background: var(--accent);
-      color: #ffffff;
-      transform: rotate(-3deg);
+    .brand:hover .brand-logo-img {
+      transform: scale(1.05);
     }
 
     .brand-name {
@@ -1056,7 +1053,11 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="./">
-        <span class="brand-mark" aria-hidden="true">MB</span>
+        <img
+          src="/favicon.png"
+          alt="Madhav Bhujel logo"
+          class="brand-logo-img"
+        >
         <span>
           <span class="brand-name">Madhav Bhujel</span>
           <span class="brand-caption">Ideas &amp; Perspectives</span>
